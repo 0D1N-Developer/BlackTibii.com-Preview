@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BlackTibii.com — Vista previa del proyecto</title>
+    <meta name="description" content="BlackTibii.com: plataforma oficial de un artista independiente con comunidad de fans, economía propia, donaciones con Stripe y panel de administración completo. Vista previa del proyecto.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0a0f0a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BlackTibii.com — Vista previa del proyecto">
+    <meta property="og:description" content="Música, shows, merch y una comunidad de fans con ranking, insignias y economía propia. PHP 8.3, MySQL, Stripe y PWA.">
+    <meta property="og:image" content="https://0d1n-developer.github.io/BlackTibii.com-Preview/img/social-preview.jpg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/app.js" defer></script>
+</head>
+
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <div class="aviso">
+        <strong>Vista previa del proyecto.</strong> BlackTibii.com se desarrolla en un repositorio privado; esta página muestra lo que hace y cómo se construyó. Los fans, donaciones y estadísticas son datos de demostración.
+    </div>
+
+    <header class="barra" id="barra">
+        <div class="contenedor barra-interior">
+            <a class="marca" href="#inicio" aria-label="BlackTibii.com, inicio">
+                <img src="img/logo.png" alt="Black Tibii" width="190" height="43">
+            </a>
+            <nav class="menu" aria-label="Secciones">
+                <a href="#que-es">Qué es</a>
+                <a href="#capturas">Capturas</a>
+                <a href="#economia">Economía</a>
+                <a href="#ingenieria">Ingeniería</a>
+                <a href="#stack">Stack</a>
+            </nav>
+            <a class="boton boton-chico" href="https://github.com/0D1N-Developer/BlackTibii.com-Preview">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                GitHub
+            </a>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <!-- Portada -->
+        <section class="portada" id="inicio">
+            <div class="contenedor portada-grid">
+                <div class="portada-texto revelar">
+                    <span class="etiqueta">Proyecto web · Pre-lanzamiento</span>
+                    <h1>La plataforma oficial de <span class="degradado">Black Tibii</span></h1>
+                    <p class="entrada">Sitio y comunidad de fans para un músico independiente: lanzamientos, shows, merch, donaciones con Stripe y un sistema de ranking, insignias y economía propia. Todo se administra desde un panel con roles y permisos.</p>
+                    <div class="acciones">
+                        <a class="boton" href="#capturas">Ver capturas</a>
+                        <a class="boton boton-fantasma" href="https://github.com/0D1N-Developer/BlackTibii.com-Preview#readme">Leer la documentación</a>
+                    </div>
+                    <ul class="chips" aria-label="Tecnologías">
+                        <li>PHP 8.3</li><li>MySQL 8</li><li>JavaScript</li><li>Stripe</li><li>PWA</li><li>Leaflet</li><li>Chart.js</li>
+                    </ul>
+                </div>
+                <div class="portada-visual revelar" aria-hidden="true">
+                    <div class="ventana">
+                        <div class="ventana-barra"><i></i><i></i><i></i><span>blacktibii.com</span></div>
+                        <img src="img/web-home.webp" alt="" width="1600" height="1000">
+                    </div>
+                    <div class="telefono">
+                        <img src="img/mobile-topfans.webp" alt="" width="540" height="1169">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cifras -->
+        <section class="cifras" aria-label="El proyecto en cifras">
+            <div class="contenedor cifras-grid">
+                <div class="cifra revelar"><strong data-contar="78">78</strong><span>tablas en MySQL</span></div>
+                <div class="cifra revelar"><strong data-contar="53">53</strong><span>insignias desbloqueables</span></div>
+                <div class="cifra revelar"><strong>180+</strong><span>cosméticos de perfil</span></div>
+                <div class="cifra revelar"><strong data-contar="12">12</strong><span>niveles de fan</span></div>
+                <div class="cifra revelar"><strong data-contar="7">7</strong><span>roles administrativos</span></div>
+                <div class="cifra revelar"><strong>90k+</strong><span>líneas de PHP, JS y CSS</span></div>
+            </div>
+        </section>
+
+        <!-- Qué es -->
+        <section class="seccion" id="que-es">
+            <div class="contenedor">
+                <header class="encabezado revelar">
+                    <span class="etiqueta">Qué es</span>
+                    <h2>Mucho más que una página de artista</h2>
+                    <p>BlackTibii.com reúne la música, los shows y la historia de Black Tibii, músico y bajista de Manzanillo, Colima, con una comunidad de fans que tiene ranking, niveles, insignias, tienda de cosméticos y resumen anual.</p>
+                </header>
+                <div class="tarjetas">
+                    <article class="tarjeta revelar">
+                        <span class="icono">🎵</span>
+                        <h3>Sitio público</h3>
+                        <p>Lanzamientos con previews de 30 segundos, eventos con mapa, feed estilo red social, tienda de merch, biografía, línea del tiempo y crew.</p>
+                    </article>
+                    <article class="tarjeta revelar">
+                        <span class="icono">🏆</span>
+                        <h3>Comunidad de fans</h3>
+                        <p>Ranking Top Fans por XP, 12 niveles, 53 insignias, 11 títulos mensuales, perfiles públicos y un <em>Wrapped</em> anual para compartir.</p>
+                    </article>
+                    <article class="tarjeta revelar">
+                        <span class="icono">🪙</span>
+                        <h3>Economía propia</h3>
+                        <p>Tibii XP, Tibii Cents y Tibii Coins, con una tienda digital de marcos, portadas, fondos, títulos y efectos de nombre.</p>
+                    </article>
+                    <article class="tarjeta revelar">
+                        <span class="icono">💳</span>
+                        <h3>Donaciones</h3>
+                        <p>Stripe Checkout en MXN con meta mensual, ranking de donadores, muro de agradecimiento y Coins como recompensa.</p>
+                    </article>
+                    <article class="tarjeta revelar">
+                        <span class="icono">🛠️</span>
+                        <h3>Panel de administración</h3>
+                        <p>Todo el sitio es editable: 7 roles con permisos por módulo, moderación, analítica, SEO, temas de temporada y Security Center.</p>
+                    </article>
+                    <article class="tarjeta revelar">
+                        <span class="icono">📱</span>
+                        <h3>Móvil y PWA</h3>
+                        <p>Diseño adaptable en cada pantalla, incluido el panel, y la opción de instalar el sitio como app con su propio service worker.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capturas -->
+        <section class="seccion seccion-alterna" id="capturas">
+            <div class="contenedor">
+                <header class="encabezado revelar">
+                    <span class="etiqueta">Capturas</span>
+                    <h2>Recorre la plataforma</h2>
+                    <p>El sitio aparece con su tema de temporada navideño, que se activa desde el panel sin tocar código. Toca cualquier captura para verla completa.</p>
+                </header>
+
+                <div class="pestanas" role="tablist" aria-label="Galerías">
+                    <button role="tab" aria-selected="true" aria-controls="g-sitio" id="t-sitio">Sitio público</button>
+                    <button role="tab" aria-selected="false" aria-controls="g-comunidad" id="t-comunidad" tabindex="-1">Comunidad</button>
+                    <button role="tab" aria-selected="false" aria-controls="g-admin" id="t-admin" tabindex="-1">Panel admin</button>
+                    <button role="tab" aria-selected="false" aria-controls="g-movil" id="t-movil" tabindex="-1">Móvil</button>
+                </div>
+
+                <div class="galeria" id="g-sitio" role="tabpanel" aria-labelledby="t-sitio">
+                    <figure><img src="img/web-home.webp" alt="Inicio con carrusel principal" loading="lazy" width="1600" height="1000"><figcaption>Inicio</figcaption></figure>
+                    <figure><img src="img/web-home-music.webp" alt="Plataformas de música, redes y galería" loading="lazy" width="1600" height="1000"><figcaption>Música, redes y galería</figcaption></figure>
+                    <figure><img src="img/web-about.webp" alt="Sobre mí con carrusel de fotos" loading="lazy" width="1600" height="1000"><figcaption>Sobre mí</figcaption></figure>
+                    <figure><img src="img/web-about-bio.webp" alt="Biografía con enlaces y videos" loading="lazy" width="1600" height="1000"><figcaption>Biografía, enlaces y videos</figcaption></figure>
+                    <figure><img src="img/web-about-crew.webp" alt="Árbol del crew" loading="lazy" width="1600" height="1000"><figcaption>Equipo (crew)</figcaption></figure>
+                    <figure><img src="img/web-gallery.webp" alt="Galería multimedia" loading="lazy" width="1600" height="1000"><figcaption>Galería multimedia</figcaption></figure>
+                    <figure><img src="img/web-releases.webp" alt="Lanzamientos" loading="lazy" width="1600" height="1000"><figcaption>Lanzamientos</figcaption></figure>
+                    <figure><img src="img/web-release.webp" alt="Álbum con tracklist y previews" loading="lazy" width="1600" height="1000"><figcaption>Álbum con previews de audio</figcaption></figure>
+                    <figure><img src="img/web-events.webp" alt="Eventos con filtros y mapa" loading="lazy" width="1600" height="1000"><figcaption>Eventos con mapa</figcaption></figure>
+                    <figure><img src="img/web-feed.webp" alt="Feed de publicaciones" loading="lazy" width="1600" height="1000"><figcaption>Feed de publicaciones</figcaption></figure>
+                    <figure><img src="img/web-store.webp" alt="Tienda de merch" loading="lazy" width="1600" height="1000"><figcaption>Tienda de merch</figcaption></figure>
+                    <figure><img src="img/web-product.webp" alt="Producto con tallas y reseñas" loading="lazy" width="1600" height="1000"><figcaption>Producto y reseñas</figcaption></figure>
+                    <figure><img src="img/web-donations.webp" alt="Donaciones con Stripe" loading="lazy" width="1600" height="1000"><figcaption>Donaciones con Stripe</figcaption></figure>
+                    <figure><img src="img/web-login.webp" alt="Inicio de sesión" loading="lazy" width="1600" height="1000"><figcaption>Inicio de sesión</figcaption></figure>
+                </div>
+
+                <div class="galeria" id="g-comunidad" role="tabpanel" aria-labelledby="t-comunidad" hidden>
+                    <figure><img src="img/web-topfans.webp" alt="Podio de Top Fans" loading="lazy" width="1600" height="1000"><figcaption>Podio de Top Fans</figcaption></figure>
+                    <figure><img src="img/web-topfans-ranking.webp" alt="Ranking Top 50" loading="lazy" width="1600" height="1000"><figcaption>Ranking Top 50</figcaption></figure>
+                    <figure><img src="img/web-topfans-donors.webp" alt="Ranking de donadores" loading="lazy" width="1600" height="1000"><figcaption>Ranking de donadores</figcaption></figure>
+                    <figure><img src="img/web-topfans-titles.webp" alt="Títulos especiales del mes" loading="lazy" width="1600" height="1000"><figcaption>Títulos especiales del mes</figcaption></figure>
+                    <figure><img src="img/fan-profile.webp" alt="Perfil del fan" loading="lazy" width="1600" height="1000"><figcaption>Perfil del fan</figcaption></figure>
+                    <figure><img src="img/web-public-profile.webp" alt="Perfil público con insignias" loading="lazy" width="1600" height="1000"><figcaption>Perfil público e insignias</figcaption></figure>
+                    <figure><img src="img/fan-merch-digital.webp" alt="Tienda de merch digital" loading="lazy" width="1600" height="1000"><figcaption>Merch digital</figcaption></figure>
+                    <figure><img src="img/fan-wrapped.webp" alt="Black Tibii Wrapped" loading="lazy" width="1600" height="1000"><figcaption>Black Tibii Wrapped</figcaption></figure>
+                </div>
+
+                <div class="galeria" id="g-admin" role="tabpanel" aria-labelledby="t-admin" hidden>
+                    <figure><img src="img/admin-dashboard.webp" alt="Dashboard de analítica" loading="lazy" width="1600" height="1000"><figcaption>Dashboard</figcaption></figure>
+                    <figure><img src="img/admin-users.webp" alt="Gestión de usuarios" loading="lazy" width="1600" height="1000"><figcaption>Usuarios</figcaption></figure>
+                    <figure><img src="img/admin-roles.webp" alt="Roles y permisos" loading="lazy" width="1600" height="1000"><figcaption>Roles y permisos</figcaption></figure>
+                    <figure><img src="img/admin-security.webp" alt="Security Center" loading="lazy" width="1600" height="1000"><figcaption>Security Center</figcaption></figure>
+                    <figure><img src="img/admin-appearance.webp" alt="Apariencia del sitio" loading="lazy" width="1600" height="1000"><figcaption>Apariencia y temas</figcaption></figure>
+                    <figure><img src="img/admin-approvals.webp" alt="Centro de aprobaciones" loading="lazy" width="1600" height="1000"><figcaption>Centro de aprobaciones</figcaption></figure>
+                    <figure><img src="img/admin-releases.webp" alt="Gestión de lanzamientos" loading="lazy" width="1600" height="1000"><figcaption>Lanzamientos</figcaption></figure>
+                    <figure><img src="img/admin-events.webp" alt="Gestión de eventos" loading="lazy" width="1600" height="1000"><figcaption>Eventos</figcaption></figure>
+                    <figure><img src="img/admin-merch-digital.webp" alt="Catálogo del merch digital" loading="lazy" width="1600" height="1000"><figcaption>Catálogo de merch digital</figcaption></figure>
+                    <figure><img src="img/admin-economy.webp" alt="Economía de Tibii Cents" loading="lazy" width="1600" height="1000"><figcaption>Economía</figcaption></figure>
+                    <figure><img src="img/admin-coins.webp" alt="Tibii Coins" loading="lazy" width="1600" height="1000"><figcaption>Tibii Coins</figcaption></figure>
+                    <figure><img src="img/admin-suggestions.webp" alt="Sugerencias de fans" loading="lazy" width="1600" height="1000"><figcaption>Sugerencias</figcaption></figure>
+                    <figure><img src="img/admin-seo.webp" alt="SEO por página" loading="lazy" width="1600" height="1000"><figcaption>SEO por página</figcaption></figure>
+                </div>
+
+                <div class="galeria galeria-movil" id="g-movil" role="tabpanel" aria-labelledby="t-movil" hidden>
+                    <figure><img src="img/mobile-home.webp" alt="Inicio en móvil" loading="lazy" width="540" height="1169"><figcaption>Inicio</figcaption></figure>
+                    <figure><img src="img/mobile-release.webp" alt="Álbum en móvil" loading="lazy" width="540" height="1169"><figcaption>Álbum</figcaption></figure>
+                    <figure><img src="img/mobile-topfans.webp" alt="Top Fans en móvil" loading="lazy" width="540" height="1169"><figcaption>Top Fans</figcaption></figure>
+                    <figure><img src="img/mobile-profile.webp" alt="Perfil en móvil" loading="lazy" width="540" height="1169"><figcaption>Perfil del fan</figcaption></figure>
+                    <figure><img src="img/mobile-merch-digital.webp" alt="Merch digital en móvil" loading="lazy" width="540" height="1169"><figcaption>Merch digital</figcaption></figure>
+                    <figure><img src="img/mobile-donations.webp" alt="Donaciones en móvil" loading="lazy" width="540" height="1169"><figcaption>Donaciones</figcaption></figure>
+                    <figure><img src="img/mobile-admin.webp" alt="Panel admin en móvil" loading="lazy" width="540" height="1169"><figcaption>Panel admin</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Economía -->
+        <section class="seccion" id="economia">
+            <div class="contenedor">
+                <header class="encabezado revelar">
+                    <span class="etiqueta">Economía de fans</span>
+                    <h2>Tres monedas, un solo sistema</h2>
+                    <p>Cada interacción tiene valor: sube al fan en el ranking, se convierte en moneda y se gasta en personalizar su perfil.</p>
+                </header>
+                <div class="monedas">
+                    <article class="moneda revelar">
+                        <span class="moneda-icono xp">XP</span>
+                        <h3>Tibii XP</h3>
+                        <p class="moneda-como">Likes, comentarios aprobados y reseñas</p>
+                        <p>Define la posición en el ranking Top Fans y el podio.</p>
+                    </article>
+                    <article class="moneda revelar">
+                        <span class="moneda-icono cents">¢</span>
+                        <h3>Tibii Cents</h3>
+                        <p class="moneda-como">Actividad en el sitio</p>
+                        <p>Se canjean por Tibii Coins con límites diarios que se ajustan desde el panel.</p>
+                    </article>
+                    <article class="moneda revelar">
+                        <span class="moneda-icono coins">T</span>
+                        <h3>Tibii Coins</h3>
+                        <p class="moneda-como">Donaciones, recompensas y canjes</p>
+                        <p>1 Coin por cada $3 MXN donados, con bonus de hasta +40 %. Se gastan en más de 180 cosméticos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arquitectura e ingeniería -->
+        <section class="seccion seccion-alterna" id="ingenieria">
+            <div class="contenedor">
+                <header class="encabezado revelar">
+                    <span class="etiqueta">Ingeniería</span>
+                    <h2>Arquitectura simple, cuidada al detalle</h2>
+                    <p>PHP 8.3 sin framework, a propósito: consultas preparadas, helpers pequeños por responsabilidad y páginas renderizadas en el servidor con JavaScript sin frameworks.</p>
+                </header>
+
+                <div class="diagrama revelar" role="img" aria-label="Diagrama: el navegador o la PWA se conectan por HTTPS a Apache, que sirve la aplicación PHP 8.3. La aplicación usa MySQL 8, archivos y audio privado, y se conecta con Stripe, el correo por PHPMailer y CloudConvert. Las tareas periódicas corren sobre la aplicación.">
+                    <div class="nodo">Navegador<br><small>o PWA instalada · HTTPS</small></div>
+                    <div class="flecha"></div>
+                    <div class="nodo">Apache<br><small>cabeceras de seguridad y CSP</small></div>
+                    <div class="flecha"></div>
+                    <div class="nodo nodo-central">PHP 8.3<br><small>sin framework · JS sin frameworks</small></div>
+                    <div class="servicios">
+                        <div class="nodo">MySQL 8<br><small>78 tablas</small></div>
+                        <div class="nodo">Stripe<br><small>Checkout y webhooks firmados</small></div>
+                        <div class="nodo">PHPMailer<br><small>verificación, recordatorios, respaldos</small></div>
+                        <div class="nodo">CloudConvert<br><small>previews de 30 s</small></div>
+                        <div class="nodo">Tareas periódicas<br><small>títulos, ranking, recordatorios</small></div>
+                    </div>
+                </div>
+
+                <div class="columnas">
+                    <article class="columna revelar">
+                        <h3><span>🔒</span> Seguridad</h3>
+                        <ul>
+                            <li>Sesión revalidada en cada petición: cae si se borra la cuenta, cambia la contraseña, un admin la cierra o tras 1 hora sin actividad.</li>
+                            <li>CSRF en todos los formularios, consultas preparadas, límites de intentos en dos niveles y bloqueo de cuenta.</li>
+                            <li>Content Security Policy, HSTS y cookies seguras, HttpOnly y SameSite.</li>
+                            <li>Subidas validadas por su MIME real y recodificadas sin metadatos; audios completos fuera de la carpeta pública.</li>
+                            <li>Usuario de BD con permisos mínimos en producción, Security Center y Activity Log.</li>
+                            <li>Varias rondas de revisiones de seguridad y pruebas de penetración internas.</li>
+                        </ul>
+                    </article>
+                    <article class="columna revelar">
+                        <h3><span>💳</span> Pagos con Stripe</h3>
+                        <ul>
+                            <li>Donaciones con Stripe Checkout en MXN, confirmadas solo por webhooks firmados.</li>
+                            <li>Procesamiento idempotente: un reintento nunca duplica la donación ni sus Coins.</li>
+                            <li>Reembolsos y contracargos automáticos: baja el monto, se retiran los Coins en proporción y se revocan insignias.</li>
+                            <li>Flujo completo probado en el modo de prueba, con reembolsos parciales y totales.</li>
+                        </ul>
+                    </article>
+                    <article class="columna revelar">
+                        <h3><span>⚡</span> Rendimiento y UX</h3>
+                        <ul>
+                            <li>Caché de miniaturas bajo demanda, imágenes diferidas y fuentes que no bloquean el pintado.</li>
+                            <li>PWA instalable con service worker.</li>
+                            <li>Colores como variables CSS editables desde el panel: un tema de temporada cambia todo el sitio.</li>
+                            <li>Panel completo usable en móvil, con buscador de secciones en el menú lateral.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stack -->
+        <section class="seccion" id="stack">
+            <div class="contenedor">
+                <header class="encabezado revelar">
+                    <span class="etiqueta">Stack</span>
+                    <h2>Tecnologías y herramientas</h2>
+                </header>
+                <div class="stack revelar">
+                    <div><h3>Backend</h3><p>PHP 8.3 sin framework, <code>mysqli</code></p></div>
+                    <div><h3>Base de datos</h3><p>MySQL 8</p></div>
+                    <div><h3>Frontend</h3><p>HTML, CSS con variables, JavaScript sin frameworks, Chart.js, Leaflet, html2canvas</p></div>
+                    <div><h3>Pagos</h3><p>Stripe Checkout y webhooks</p></div>
+                    <div><h3>Correo</h3><p>PHPMailer por SMTP</p></div>
+                    <div><h3>Multimedia</h3><p>CloudConvert (ffmpeg) y GD</p></div>
+                    <div><h3>Entorno</h3><p>Laragon en Windows, Apache, Composer, Git y GitHub</p></div>
+                    <div><h3>Herramientas</h3><p>VS Code, Stripe CLI, Edge headless y Claude Code como asistente de desarrollo</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Autor -->
+        <section class="seccion autor-seccion">
+            <div class="contenedor">
+                <div class="autor revelar">
+                    <div>
+                        <span class="etiqueta">Autor</span>
+                        <h2>Luis Esteban Alcaraz</h2>
+                        <p>Diseño y desarrollo de <strong>0D1N Software</strong>, desde Manzanillo, Colima, México. También es el músico detrás de Black Tibii, así que este proyecto se construyó desde los dos lados: el del artista y el del desarrollador.</p>
+                    </div>
+                    <div class="autor-acciones">
+                        <a class="boton" href="https://github.com/0D1N-Developer">Ver perfil en GitHub</a>
+                        <a class="boton boton-fantasma" href="https://github.com/0D1N-Developer/BlackTibii.com-Preview/blob/main/README.md">Documentación en inglés</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor pie-interior">
+            <img src="img/logo.png" alt="Black Tibii" width="140" height="32">
+            <p>© 2026 Luis Esteban Alcaraz. Todos los derechos reservados. Las capturas usan datos de demostración ficticios; la música, fotos y arte pertenecen a Black Tibii.</p>
+        </div>
+    </footer>
+
+    <dialog class="visor" id="visor" aria-label="Captura ampliada">
+        <button class="visor-cerrar" type="button" aria-label="Cerrar">✕</button>
+        <button class="visor-nav visor-prev" type="button" aria-label="Anterior">‹</button>
+        <figure>
+            <img id="visorImg" src="" alt="">
+            <figcaption id="visorTexto"></figcaption>
+        </figure>
+        <button class="visor-nav visor-sig" type="button" aria-label="Siguiente">›</button>
+    </dialog>
+</body>
+
+</html>
