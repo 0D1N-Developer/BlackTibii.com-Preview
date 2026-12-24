@@ -131,6 +131,7 @@ BlackTibii.com es el sitio oficial y la plataforma de fans de **Black Tibii**, m
   <img src="assets/screenshots/mobile-merch-digital.webp" width="24%" alt="Merch digital en móvil">
   <img src="assets/screenshots/mobile-donations.webp" width="24%" alt="Donaciones en móvil">
   <img src="assets/screenshots/mobile-admin.webp" width="24%" alt="Panel de administración en móvil">
+  <img src="assets/screenshots/mobile-admin-notifications.webp" width="24%" alt="Notificaciones del panel en móvil">
 </p>
 
 ## Funciones
