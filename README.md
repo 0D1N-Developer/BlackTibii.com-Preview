@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="README.es.md">Leer en español</a> ·
-  <a href="https://0d1n-developer.github.io/BlackTibii.com-Preview/">Live showcase</a> ·
+  <a href="https://0d1n-developer.github.io/BlackTibii.com-Preview/">Live static preview</a> ·
   <strong>blacktibii.com</strong> (coming soon)
 </p>
 

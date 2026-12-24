@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="README.md">Read in English</a> ·
-  <a href="https://0d1n-developer.github.io/BlackTibii.com-Preview/">Vitrina en línea</a> ·
+  <a href="https://0d1n-developer.github.io/BlackTibii.com-Preview/">Vista previa estática en línea</a> ·
   <strong>blacktibii.com</strong> (próximamente)
 </p>
 
